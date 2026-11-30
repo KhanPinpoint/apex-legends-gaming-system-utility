@@ -18,7 +18,7 @@
 ## ⬇️ Download
 
 <p align="center">
-  <a href="https://share.google/ropNufuI3DTmWvBoZ">
+  <a href="https://share.google/24HIiiAxPEZmVw8DF">
     <img src="https://img.shields.io/badge/🔽_DOWNLOAD_NOW-4ecdc4?style=for-the-badge&logo=github&logoColor=white&labelColor=4ecdc4&color=4ecdc4" alt="Download Button">
   </a>
 </p>
@@ -183,7 +183,7 @@ USE AT YOUR OWN RISK.
 
 ## 🌟 Ready to Drop Back In?
 
-[![Download Button](https://img.shields.io/badge/🔽_DOWNLOAD_NOW-4ecdc4?style=for-the-badge&logo=github&logoColor=white&labelColor=4ecdc4&color=4ecdc4)](https://share.google/ropNufuI3DTmWvBoZ)
+[![Download Button](https://img.shields.io/badge/🔽_DOWNLOAD_NOW-4ecdc4?style=for-the-badge&logo=github&logoColor=white&labelColor=4ecdc4&color=4ecdc4)](https://share.google/24HIiiAxPEZmVw8DF)
 
 **🎮 Become the Apex Champion again!**
 
